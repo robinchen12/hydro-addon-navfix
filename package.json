@@ -1,0 +1,9 @@
+{
+    "name": "navfix",
+    "version": "0.1.0",
+    "description": "修顶部导航：菜单项折行时导航会撑高（sticky + height:auto），不再压在正文上；不折行时仍是 45px，外观不变",
+    "main": "index.ts",
+    "author": "Lingma",
+    "license": "AGPL-3.0",
+    "keywords": ["hydrooj", "addon", "nav", "responsive"]
+}
